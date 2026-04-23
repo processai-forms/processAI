@@ -1,192 +1,425 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>ProcessAI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProcessAI — Automate Any Web Form Without Code</title>
+  <meta name="description" content="Record a workflow once. ProcessAI replays it on every row of your CSV — automatically, with screenshot proof, running entirely on your server." />
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
-    <body>
 
-<header class="navbar">
-  <div class="logo">⚡ ProcessAI</div>
-
-  <nav>
-    <a class="active" href="#">Home</a>
-    <a href="#features">Features</a>
-    <a href="#how">How it works</a>
-    <a href="#security">Security</a>
-  </nav>
-
-  <button class="btn-primary small">Request Access</button>
-</header>
-
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-left">
-
-    <div class="tag">AI-POWERED WORKFLOW AUTOMATION</div>
-
-    <h1>
-      Automate any web workflow<br>
-      <span>without APIs</span>
-    </h1>
-
-    <p>
-      ProcessAI uses AI agents to complete real-world web forms and workflows
-      across any application — securely and on your infrastructure.
-    </p>
-
-    <div class="hero-buttons">
-      <button class="btn-primary">Watch Demo</button>
-      <button class="btn-secondary">Join Waitlist</button>
-    </div>
-
-    <div class="badges">
-      <span>✔ No APIs required</span>
-      <span>✔ Runs on your server</span>
-      <span>✔ Enterprise secure</span>
-    </div>
+<!-- ── NAV ── -->
+<nav>
+  <div class="container nav-inner">
+    <a href="#" class="nav-logo">Process<span>AI</span></a>
+    <ul class="nav-links">
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#security">Security</a></li>
+    </ul>
+    <a href="#access" class="btn btn-primary btn-sm">Try Free</a>
   </div>
+</nav>
 
-  <div class="hero-right">
-    <div class="mock">
-      <div class="mock-header">
-        <span>Workflow Run</span>
-        <span class="status">Completed</span>
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-inner">
+
+      <div class="hero-left">
+        <div class="hero-eyebrow">
+          <span class="hero-eyebrow-dot"></span>
+          Browser automation — no code, no APIs
+        </div>
+
+        <h1 class="hero-headline">
+          Your team fills the same<br>
+          web forms <em>every single day.</em>
+        </h1>
+
+        <p class="hero-sub">
+          Record a workflow once. ProcessAI replays it on every row of your CSV — automatically, with screenshot proof, running entirely on your server.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#access" class="btn btn-primary btn-lg">Try 1 workflow free →</a>
+          <a href="mailto:prashantmishra2901@gmail.com?subject=ProcessAI%20Demo%20Request" class="btn btn-secondary btn-lg">Book a 15-min demo</a>
+        </div>
+
+        <div class="hero-badges">
+          <span class="badge"><span class="badge-check">✓</span> No code or APIs</span>
+          <span class="badge"><span class="badge-check">✓</span> Runs on your server</span>
+          <span class="badge"><span class="badge-check">✓</span> Works on any web form</span>
+          <span class="badge"><span class="badge-check">✓</span> Screenshot proof</span>
+        </div>
       </div>
 
-      <div class="mock-steps">
-        <div>✔ Open site</div>
-        <div>✔ Fill form</div>
-        <div>✔ Upload documents</div>
-        <div>✔ Submit</div>
+      <div class="hero-right">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="terminal-title">processai — workflow run</span>
+          </div>
+          <div class="terminal-body">
+            <div><span class="t-cmd">▶</span> processai run prior-auth.workflow --csv patients.csv</div>
+            <div class="t-blank"></div>
+            <div class="t-row">  Row 1/3 — Jane Smith</div>
+            <div class="t-step"><span class="t-label">  ✓ Patient Name</span><span class="t-result">[screenshot saved]</span></div>
+            <div class="t-step"><span class="t-label">  ✓ Date of Birth</span><span class="t-result">[screenshot saved]</span></div>
+            <div class="t-step"><span class="t-label">  ✓ Insurance ID</span><span class="t-result">[screenshot saved]</span></div>
+            <div class="t-step"><span class="t-label">  ✓ Form submitted</span><span class="t-result">[screenshot saved]</span></div>
+            <div class="t-blank"></div>
+            <div class="t-row">  Row 2/3 — Marcus Lee</div>
+            <div class="t-step"><span class="t-label">  ✓ Patient Name</span><span class="t-result">[screenshot saved]</span></div>
+            <div class="t-step"><span class="t-label">  ✓ Date of Birth</span><span class="t-result">[screenshot saved]</span></div>
+            <div class="t-step"><span class="t-label">  ✓ Insurance ID</span><span class="t-result">[screenshot saved]</span></div>
+            <div class="t-step"><span class="t-label">  ✓ Form submitted</span><span class="t-result">[screenshot saved]</span></div>
+            <div class="t-blank"></div>
+            <div class="t-success">  ✓ 3/3 rows complete · 0 errors · 12 screenshots saved<span class="t-cursor"></span></div>
+          </div>
+        </div>
       </div>
 
-      <div class="mock-form">
-        <div class="line"></div>
-        <div class="line"></div>
-        <div class="line active"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── INDUSTRIES STRIP ── -->
+<section id="industries">
+  <div class="container">
+    <div class="industries-inner">
+      <span class="industries-label">Used by teams in</span>
+      <div class="industry-tags">
+        <span class="industry-tag">🏥 Healthcare</span>
+        <span class="industry-tag">⚖️ Legal</span>
+        <span class="industry-tag">🛂 Immigration</span>
+        <span class="industry-tag">📊 CRM / Sales</span>
+        <span class="industry-tag">💰 Finance</span>
+        <span class="industry-tag">👥 HR</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- TRUST STRIP -->
-<section class="trust">
-  <p>BUILT FOR TEAMS THAT RUN ON FORMS</p>
-  <div>
-    <span>Immigration</span>
-    <span>Legal</span>
-    <span>Healthcare</span>
-    <span>CRM</span>
-    <span>Finance</span>
-  </div>
-</section>
-
-<!-- FEATURES -->
-<section id="features" class="section">
-  <h2>Replace brittle automation with AI agents</h2>
-
-  <div class="grid">
-    <div class="card">
-      <h3>Understand</h3>
-      <p>Reads any website like a human.</p>
+<!-- ── HOW IT WORKS ── -->
+<section id="how">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">How it works</span>
+      <h2>From 4 hours of form-filling to<br>a 3-step setup</h2>
+      <p>No integrations. No code. No APIs. If a human can fill it, ProcessAI can fill it.</p>
     </div>
 
-    <div class="card">
-      <h3>Act</h3>
-      <p>Clicks, types, uploads automatically.</p>
-    </div>
-
-    <div class="card">
-      <h3>Self-heal</h3>
-      <p>Recovers from UI changes automatically.</p>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-num">Step 01</div>
+        <span class="step-icon">⏺</span>
+        <h3>Record once</h3>
+        <p>Open ProcessAI, click Start Recording, then fill out the form normally in your browser. Click Stop when you're done. That's your workflow.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">Step 02</div>
+        <span class="step-icon">📋</span>
+        <h3>Upload your CSV</h3>
+        <p>Export your spreadsheet as a CSV. One column per field — patient names, IDs, dates, whatever the form needs. No special format required.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">Step 03</div>
+        <span class="step-icon">▶</span>
+        <h3>Watch it run</h3>
+        <p>ProcessAI fills every row automatically, takes a screenshot at each step, and saves a full proof log. You're done before your coffee gets cold.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section id="how" class="section dark">
-  <h2>How it works</h2>
+<!-- ── FEATURES ── -->
+<section id="features">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Features</span>
+      <h2>Built for real-world forms,<br>not toy demos</h2>
+      <p>Government portals. Insurance systems. Custom CRMs. ProcessAI handles them all.</p>
+    </div>
 
-  <div class="grid">
-    <div class="card">1. Define workflow</div>
-    <div class="card">2. AI navigates UI</div>
-    <div class="card">3. Executes actions</div>
-    <div class="card">4. Completes task</div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🌐</div>
+        <h3>Any web form, any site</h3>
+        <p>If a human can fill it in a browser, ProcessAI can fill it. No APIs, no integrations, no code — it works at the browser level, just like your staff does.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔧</div>
+        <h3>Self-healing AI</h3>
+        <p>Portals update. Forms change. When a selector breaks, ProcessAI's AI automatically finds the right element and writes the fix back into the workflow — so the next run just works. Available on every plan including the free trial.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📸</div>
+        <h3>Submit your way — manual or auto</h3>
+        <p>Choose whether ProcessAI submits each form automatically or pauses for your review before hitting Submit. You stay in full control of what goes out, every time.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔄</div>
+        <h3>Automatic data transformation</h3>
+        <p>Bring messy data as-is. ProcessAI can uppercase, lowercase, reformat dates, trim whitespace, and more — before anything hits the form. No spreadsheet cleanup required.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🧠</div>
+        <h3>AI that runs entirely on your machine</h3>
+        <p>The self-healing AI is built into the app and runs locally. No calls to OpenAI, Gemini, or any external service. Your data never touches a third-party AI — ever.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🗓️</div>
+        <h3>Schedule runs &amp; get email updates</h3>
+        <p>Set a workflow to run on a schedule — daily, weekly, or at a specific time. ProcessAI emails you when it's done so you don't have to watch it run.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <h3>Your data never leaves</h3>
+        <p>ProcessAI runs entirely on your Mac or server. No cloud sync. No telemetry. Whatever data you're submitting stays in your building — never transmitted, never logged externally.</p>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- SECURITY -->
-<section id="security" class="section">
-  <h2>Enterprise-grade security</h2>
-  <p class="sub">
-    Runs fully on your infrastructure. No data leaves your environment.
-  </p>
-</section>
+<!-- ── PRICING ── -->
+<section id="pricing">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Pricing</span>
+      <h2>Start free. Pay when it saves you time.</h2>
+      <p>Try it on a real workflow before spending a dollar. No credit card required.</p>
+    </div>
 
-<!-- CTA -->
-<!-- CTA / WAITLIST -->
-<section id="cta" class="cta">
-  <h2>Get early access to ProcessAI</h2>
-  <p>
-    Join teams using AI agents to automate real-world workflows across any web application.
-  </p>
+    <div class="pricing-grid">
 
-  <form 
-    class="cta-box"
-    action="https://docs.google.com/forms/d/e/1FAIpQLSf0H9Vv1yN8r0JHGkBmXYAxJrQa0IELenIMgiMG6dMS4HvO7w/formResponse"
-    method="POST"
-    target="_blank"
-  >
-    <!-- IMPORTANT: replace entry.123456 with your real Google Forms field id -->
-    <!-- NAME -->
-    <input
-      type="text"
-      name="entry.1343791311"
-      placeholder="Name"
-      required
-    />
+      <div class="pricing-card">
+        <div class="pricing-tier">Free Trial</div>
+        <div class="pricing-price">$0</div>
+        <div class="pricing-desc">1 workflow · 1 run<br>See it work on your actual forms</div>
+        <hr class="pricing-divider" />
+        <ul class="pricing-features">
+          <li>1 recorded workflow</li>
+          <li>1 CSV row per run</li>
+          <li>Screenshot proof</li>
+          <li>Self-healing AI</li>
+          <li class="na">Unlimited workflows</li>
+          <li class="na">Priority support</li>
+        </ul>
+        <div class="pricing-cta">
+          <a href="#access" class="btn btn-secondary" style="width:100%;justify-content:center;">Get the free trial</a>
+        </div>
+      </div>
 
-    <!-- EMAIL -->
-    <input
-      type="email"
-      name="entry.215914670"
-      placeholder="Email address"
-      required
-    />
+      <div class="pricing-card">
+        <div class="pricing-tier">Starter</div>
+        <div class="pricing-price">$299<span>/mo</span></div>
+        <div class="pricing-desc">For small teams with a<br>handful of recurring workflows</div>
+        <hr class="pricing-divider" />
+        <ul class="pricing-features">
+          <li>Unlimited workflows</li>
+          <li>Up to 500 CSV rows/run</li>
+          <li>Screenshot proof</li>
+          <li>Self-healing AI</li>
+          <li class="na">Priority support</li>
+          <li class="na">Setup call included</li>
+        </ul>
+        <div class="pricing-cta">
+          <a href="#access" class="btn btn-secondary" style="width:100%;justify-content:center;">Request access</a>
+        </div>
+      </div>
 
-    <!-- INDUSTRY -->
-    <select name="entry.2140291779" required>
-      <option value="">Industry</option>
-      <option value="Immigration">Immigration</option>
-      <option value="Legal">Legal</option>
-      <option value="Healthcare">Healthcare</option>
-      <option value="Finance">Finance</option>
-      <option value="CRM">CRM / Sales</option>
-      <option value="Other">Other</option>
-    </select>
+      <div class="pricing-card featured">
+        <div class="pricing-badge">Most popular</div>
+        <div class="pricing-tier">Growth</div>
+        <div class="pricing-price">$499<span>/mo</span></div>
+        <div class="pricing-desc">For offices running dozens of<br>workflows every week</div>
+        <hr class="pricing-divider" />
+        <ul class="pricing-features">
+          <li>Unlimited workflows</li>
+          <li>Up to 2,000 CSV rows/run</li>
+          <li>Screenshot proof</li>
+          <li>Self-healing AI</li>
+          <li>Priority support</li>
+          <li class="na">Setup call included</li>
+        </ul>
+        <div class="pricing-cta">
+          <a href="#access" class="btn btn-primary" style="width:100%;justify-content:center;">Request access</a>
+        </div>
+      </div>
 
-    <button class="btn-primary" type="submit">
-      Request Access
-    </button>
-  </form>
+      <div class="pricing-card">
+        <div class="pricing-tier">Practice</div>
+        <div class="pricing-price">$999<span>/mo</span></div>
+        <div class="pricing-desc">For practices with high volume<br>and complex workflows</div>
+        <hr class="pricing-divider" />
+        <ul class="pricing-features">
+          <li>Unlimited workflows</li>
+          <li>Unlimited CSV rows</li>
+          <li>Screenshot proof</li>
+          <li>Self-healing AI</li>
+          <li>Priority support</li>
+          <li>Setup call included</li>
+        </ul>
+        <div class="pricing-cta">
+          <a href="#access" class="btn btn-secondary" style="width:100%;justify-content:center;">Request access</a>
+        </div>
+      </div>
 
-  <div class="cta-subtext">
-    No spam. Early access only.
+    </div>
   </div>
 </section>
 
-<footer class="footer">
-  © 2026 ProcessAI
+<!-- ── SECURITY ── -->
+<section id="security">
+  <div class="container">
+    <div class="security-grid">
+
+      <div class="security-left">
+        <span class="section-label">Security &amp; Privacy</span>
+        <h2>Built for offices that handle sensitive data</h2>
+        <ul class="security-points">
+          <li>
+            <div class="sec-icon">🖥</div>
+            <div>
+              <strong>Runs on your hardware</strong>
+              <span>Mac or Linux server. Nothing is hosted externally. You control the machine.</span>
+            </div>
+          </li>
+          <li>
+            <div class="sec-icon">🚫</div>
+            <div>
+              <strong>Zero cloud sync, zero telemetry</strong>
+              <span>ProcessAI never phones home. No usage data, no form data, no screenshots leave your network.</span>
+            </div>
+          </li>
+          <li>
+            <div class="sec-icon">🔑</div>
+            <div>
+              <strong>Credentials stay local</strong>
+              <span>Login passwords and session tokens are stored only in your local environment — never transmitted to any server.</span>
+            </div>
+          </li>
+          <li>
+            <div class="sec-icon">📋</div>
+            <div>
+              <strong>Screenshot audit trail</strong>
+              <span>Every action is captured locally. You have a complete record of what was submitted and when.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="security-callout">
+        <blockquote>
+          "Everything runs on your server. Sensitive data never leaves your building."
+        </blockquote>
+        <p>
+          ProcessAI is built for industries that can't afford data leaks. All processing happens on your hardware — including the AI, which runs locally and never calls OpenAI, Gemini, or any external service. No data leaves your network, period.
+        </p>
+        <div class="hipaa-note">
+          ⚠️ Not a HIPAA Business Associate. Data stays local by design.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── ACCESS / CTA ── -->
+<section id="access">
+  <div class="container">
+    <div class="access-inner">
+
+      <div class="access-left">
+        <span class="section-label">Get started</span>
+        <h2>Try it yourself — or we'll run it together</h2>
+        <p>
+          Fill out the form to get the free trial download in your inbox within 24 hours.
+          Record 1 workflow, run it on 1 row of your CSV. No credit card, no commitment.
+        </p>
+
+        <p style="font-size:0.9375rem; color:var(--muted); margin-bottom:8px;">Prefer a hands-on introduction?</p>
+        <a
+          href="mailto:prashantmishra2901@gmail.com?subject=ProcessAI%20Demo%20Request&body=Hi%2C%20I%27d%20like%20to%20book%20a%2015-minute%20demo%20of%20ProcessAI."
+          class="demo-option"
+        >
+          <div class="demo-icon">📅</div>
+          <div class="demo-text">
+            <strong>Book a 15-min demo call</strong>
+            <span>We'll record a workflow on your actual form and run it live. You leave with a working automation.</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="access-form">
+        <h3>Get your free trial</h3>
+        <p class="form-sub">You'll receive a download link within 24 hours. No credit card required.</p>
+
+        <form
+          action="https://docs.google.com/forms/d/e/1FAIpQLSf0H9Vv1yN8r0JHGkBmXYAxJrQa0IELenIMgiMG6dMS4HvO7w/formResponse"
+          method="POST"
+          target="_blank"
+        >
+          <input type="hidden" name="entry.tier" value="free-trial" />
+
+          <div class="form-group">
+            <label for="f-name">Your name</label>
+            <input id="f-name" type="text" name="entry.1343791311" placeholder="Jane Smith" required />
+          </div>
+
+          <div class="form-group">
+            <label for="f-email">Work email</label>
+            <input id="f-email" type="email" name="entry.215914670" placeholder="jane@yourclinic.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="f-industry">Industry</label>
+            <select id="f-industry" name="entry.2140291779" required>
+              <option value="">Select your industry</option>
+              <option value="Healthcare">Healthcare / Medical office</option>
+              <option value="Immigration">Immigration</option>
+              <option value="Legal">Legal</option>
+              <option value="Finance">Finance</option>
+              <option value="CRM">CRM / Sales</option>
+              <option value="HR">HR</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg form-submit">
+            Send me the free trial →
+          </button>
+          <p class="form-footer">No spam. You'll get one email with the download link.</p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-logo">Process<span>AI</span></span>
+      <p>Privacy-first browser automation · © 2026 ProcessAI</p>
+      <div class="footer-links">
+        <a href="mailto:prashantmishra2901@gmail.com">Contact</a>
+        <a href="#security">Privacy</a>
+        <a href="#access">Get started</a>
+      </div>
+    </div>
+  </div>
 </footer>
 
-</body>
 </body>
 </html>
